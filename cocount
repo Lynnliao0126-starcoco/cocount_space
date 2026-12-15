@@ -37,3 +37,338 @@ index.html
     </button>
 </body>
 </html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lynn's Coconut Space</title>
+
+<style>
+:root {
+    --pink: #f4a9cb;
+    --purple: #e8daff;
+    --blue: #8eb8f0;
+    --text: #655078;
+}
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--text);
+    background: linear-gradient(
+        135deg, #fff0f7, #f1e6ff, #e6efff
+    );
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding: 22px;
+    background: #fff8fcdc;
+    backdrop-filter: blur(15px);
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #ce75aa;
+}
+
+.hero {
+    min-height: 85vh;
+    padding: 80px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.mascot {
+    font-size: 90px;
+    animation: floating 3s ease-in-out infinite;
+}
+
+@keyframes floating {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+h1 {
+    font-size: clamp(42px, 7vw, 85px);
+    margin: 15px 0;
+    color: #9875c5;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+.button {
+    display: inline-block;
+    padding: 15px 32px;
+    margin-top: 20px;
+    background: linear-gradient(
+        120deg, #f4a9cb, #bca3ed
+    );
+    border-radius: 40px;
+    color: white;
+    text-decoration: none;
+    box-shadow: 0 8px 20px #d5b4e680;
+    transition: 0.3s;
+}
+
+.button:hover {
+    transform: translateY(-4px);
+}
+
+section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 65px 24px;
+    scroll-margin-top: 110px;
+}
+
+h2 {
+    font-size: 32px;
+    text-align: center;
+    color: #9875c5;
+}
+
+.card {
+    background: #ffffffbd;
+    padding: 30px;
+    margin: 20px 0;
+    border: 2px solid #ffffff;
+    border-radius: 26px;
+    box-shadow: 0 12px 35px #a48ac31a;
+    transition: 0.3s;
+    line-height: 1.8;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tag {
+    padding: 8px 16px;
+    background: #eee2ff;
+    border-radius: 30px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+footer {
+    text-align: center;
+    background: #ffe4f1;
+    padding: 35px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Me</a>
+    <a href="#education">Education</a>
+    <a href="#career">Career</a>
+    <a href="#projects">Projects</a>
+    <a href="#world">My World</a>
+</nav>
+
+<header class="hero" id="home">
+
+    <div class="mascot">🥥</div>
+
+    <h1>Coconut Space</h1>
+
+    <h3>Hi, I'm Lynn ♡</h3>
+
+    <p>
+        Welcome to my little digital universe.<br>
+        Curious mind. Big dreams. Endless possibilities.
+    </p>
+
+    <a class="button" href="#about">
+        Explore My World ✨
+    </a>
+
+</header>
+
+<section id="about">
+
+    <h2>🌷 About Me</h2>
+
+    <div class="card">
+
+        <h3>Yinglin Liao | Lynn</h3>
+
+        <p>
+            I am a chemistry graduate from the University
+            of Ottawa with interests in finance, technology,
+            business strategy and innovation.
+        </p>
+
+        <p>
+            I enjoy exploring new ideas, connecting people
+            and transforming complex information into
+            meaningful insights.
+        </p>
+
+        <div class="tags">
+            <span class="tag">ENFP</span>
+            <span class="tag">Aquarius</span>
+            <span class="tag">Chemistry</span>
+            <span class="tag">Finance</span>
+            <span class="tag">Technology</span>
+            <span class="tag">Bilingual</span>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="education">
+
+    <h2>🎓 Education</h2>
+
+    <div class="card">
+
+        <h3>University of Ottawa</h3>
+
+        <p>Bachelor of Science — Chemistry</p>
+
+        <p>Ottawa, Canada</p>
+
+        <h4>Academic Background</h4>
+
+        <div class="tags">
+            <span class="tag">Organic Chemistry</span>
+            <span class="tag">Analytical Chemistry</span>
+            <span class="tag">Physical Chemistry</span>
+            <span class="tag">Calculus</span>
+            <span class="tag">Statistics</span>
+            <span class="tag">Linear Algebra</span>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="career">
+
+    <h2>💼 Career Journey</h2>
+
+    <div class="card">
+        <h3>Brand & Project Operations</h3>
+        <p>
+            Experience in brand communication,
+            technology industry engagement and
+            project coordination.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Student Leadership</h3>
+        <p>
+            University of Ottawa Chinese Students'
+            Association — Vice President
+        </p>
+        <p>
+            Canadian Federation of Chinese Students
+            — Media Department Leadership
+        </p>
+    </div>
+
+</section>
+
+<section id="projects">
+
+    <h2>💻 My Projects</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>🥥 Coconut Space</h3>
+            <p>My personal digital universe.</p>
+        </div>
+
+        <div class="card">
+            <h3>📊 Finance Lab</h3>
+            <p>
+                An upcoming project exploring financial
+                modeling and company valuation.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🔬 Chemistry Lab</h3>
+            <p>
+                A future collection of chemistry
+                knowledge and research projects.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="world">
+
+    <h2>🎀 My Little World</h2>
+
+    <div class="grid">
+
+        <div class="card">🌏 Travel & Exploration</div>
+        <div class="card">🎮 Gaming</div>
+        <div class="card">✨ AI & Innovation</div>
+        <div class="card">📚 Lifelong Learning</div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>Made with love ♡ by Lynn</p>
+    <p>© 2026 Coconut Space</p>
+</footer>
+
+</body>
+</html>
