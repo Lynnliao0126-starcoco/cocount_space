@@ -215,7 +215,11 @@ footer {
 
 <header class="hero" id="home">
 
-    <div class="mascot">🥥</div>
+  <div class="mascot">
+    <img src="stitch.png"
+         alt="Stitch"
+         width="220">
+</div>
 
     <h1>Coconut Space</h1>
 
