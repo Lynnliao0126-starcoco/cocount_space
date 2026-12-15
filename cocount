@@ -1,0 +1,39 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coconut Space</title>
+    <style>
+        body {
+            background: #fff1f5;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            color: #614553;
+            margin: 0;
+            padding: 100px 20px;
+        }
+        h1 {
+            font-size: 48px;
+        }
+        button {
+            background: #e9a0b7;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>🥥 Coconut Space</h1>
+    <h2>Hi, I'm Lynn!</h2>
+    <p>Welcome to my little digital universe.</p>
+    <p>Chemistry · Finance · Technology · Life</p>
+    <button onclick="alert('Welcome to my world!')">
+        Explore My Space
+    </button>
+</body>
+</html>
